@@ -1,0 +1,11 @@
+{
+  "name": "still-waiting",
+  "version": "1.0.0",
+  "description": "Pennsylvania disability bills that keep coming back, how far each one got, and what is coming in 2027-28.",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "start": "python3 -m http.server 8080"
+  },
+  "license": "MIT"
+}

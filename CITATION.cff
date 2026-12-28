@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use Still Waiting or its data, please cite it as below."
+title: "Still Waiting: Pennsylvania Disability Bills That Keep Coming Back"
+abstract: "A free, nonpartisan, bilingual tracker of Pennsylvania disability proposals filed in at least three legislative sessions since 2015, how far each bill got, and sponsor memos for 2027-28."
+authors:
+  - family-names: Meyering
+    given-names: Nico
+type: software
+license: MIT
+version: 1.0.0
+date-released: "2026-12-26"
+url: "https://meyeringn.github.io/still-waiting/"
+repository-code: "https://github.com/meyeringn/still-waiting"
+keywords:
+  - disability rights
+  - accessibility
+  - civic technology
+  - state legislation
+  - Pennsylvania

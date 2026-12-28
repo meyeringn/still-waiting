@@ -1,0 +1,15 @@
+{
+  "note": "Which bills belong to which proposal, chosen by hand. match: memo = the sponsor memo was read and describes this proposal or names the earlier bill; title = official title states the proposal, or same sponsor and same title as a memo-checked bill.",
+  "proposals": {
+    "office": {"2015": {"sb271":"memo","hb1183":"title"}, "2017": {"sb158":"title","hb875":"title"}, "2019": {"sb852":"title"}, "2021": {"sb367":"title"}, "2023": {"sb452":"memo"}, "2025": {"sb592":"memo"}},
+    "civil-service": {"2015": {"sb1326":"title","hb2031":"title"}, "2017": {"sb157":"title"}, "2019": {"sb134":"title"}, "2021": {"sb365":"title"}, "2023": {"sb451":"memo"}, "2025": {"sb593":"memo"}},
+    "braille-ballots": {"2019": {"hb1235":"title"}, "2021": {"hb621":"title"}, "2023": {"hb500":"title"}, "2025": {"hb534":"memo"}},
+    "hearing-aids": {"2019": {"hb2105":"title"}, "2021": {"hb493":"title"}, "2023": {"hb1609":"title"}, "2025": {"hb1670":"title"}},
+    "dsp-rates": {"2019": {"hb2798":"title"}, "2021": {"hb92":"title"}, "2023": {"hb661":"title","sb684":"title"}, "2025": {"hb1939":"memo","sb617":"title"}},
+    "placard-words": {"2019": {"hb2189":"memo"}, "2021": {"hb96":"memo"}, "2023": {"hb185":"memo"}, "2025": {"hb951":"memo"}},
+    "wheelchair-care": {"2021": {"hb2522":"memo"}, "2023": {"sb511":"memo","hb183":"title"}, "2025": {"sb594":"memo","hb2613":"title"}},
+    "interrogation": {"2021": {"hb1999":"title"}, "2023": {"hb934":"title"}, "2025": {"hb1247":"memo"}},
+    "vet-pensions": {"2015": {"hb495":"memo"}, "2017": {"hb304":"memo"}, "2019": {"hb2082":"memo","sb276":"title"}, "2021": {"hb1220":"memo","sb150":"title"}, "2023": {"sb189":"title"}, "2025": {"hb1144":"title","sb534":"memo"}},
+    "vet-licenses": {"2015": {"hb1523":"memo"}, "2017": {"hb1153":"title"}, "2019": {"hb1380":"title"}, "2021": {"hb490":"memo"}, "2023": {"hb877":"memo"}, "2025": {"hb968":"memo"}}
+  }
+}

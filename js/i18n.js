@@ -1,0 +1,72 @@
+/* Interface text. Facts live in data.js and bills.js, not here. */
+(function (root) {
+  "use strict";
+  var T = {
+    en: {
+      docTitle: "Still Waiting: Pennsylvania disability bills that keep coming back", langBtn: "Español", langBtnLang: "es",
+      skip: "Skip to main content", h1: "Same bills. New number. Still waiting.",
+      lede: "Pennsylvania's legislature starts over every two years. A bill that doesn't pass is gone, and its supporters have to file it again. These disability proposals have been filed in at least three sessions.",
+      boardProposals: "proposals tracked", boardBills: "bills filed since 2015", boardLaws: "became law",
+      boardNote: "We chose proposals because they keep coming back, so this isn't a sample of all disability bills.",
+      filterLegend: "Show", fAll: "Everything", fDisability: "Disability bills", fVeterans: "Disabled veterans' bills",
+      hDisability: "Disability bills", hVeterans: "Disabled veterans' bills",
+      hKey: "How far a bill can get",
+      s0: "None found", s1: "Sent to committee", s2: "Cleared a committee", s3: "Passed one chamber", s4: "Became law",
+      k1: "Every bill starts here. Most stop here too.", k2: "A committee voted to send it on.", k3: "The House or Senate passed it.", k4: "Both chambers passed it and it became an act.",
+      stub: "sessions", would: "What it would do", source: "Sponsor's memo", track: "How far it got, session by session",
+      nextNone: "No memo found yet", nextYes: "Memo filed {date}",
+      billsN: "Every bill and every step ({n})", sponsor: "Main sponsor", cos: "co-sponsors", official: "Official page for {id}", vote: "Passed {v}",
+      matchTitle: "Matched by its official title, not by a sponsor memo.",
+      ask: "Ask your legislator about it", askHelp: "This message takes no side. Change it however you like. It stays on your device.",
+      msg: "Dear Senator or Representative,\n\nI live in your district. I'm writing about a proposal that has been filed in {n} legislative sessions since 2015 and hasn't become law: {title}. The most recent bill was {id} in 2025-26.\n\nDo you expect it to be filed again in 2027-28? Do you support it, and why or why not? If it goes to a committee you sit on, will you ask for a hearing or a vote?\n\nThank you,\n[Your name and address]",
+      msgLabel: "Your message", copy: "Copy message", copied: "Copied. Paste it into an email or a web form.", copyFail: "Copying didn't work. Select the text and copy it yourself.",
+      find: "Find your legislators",
+      hComing: "Coming up in 2027-28", comingLede: "Before filing a bill, a legislator sends colleagues a memo asking for co-sponsors. These memos went out in December 2026. They aren't bills yet, and some may never be filed.",
+      house: "House", senate: "Senate", former: "was {id} last session", opens: "Read the memo",
+      hMethod: "What to know before you quote this",
+      m1: "Records start with the 2015-16 session. Some proposals may be older.",
+      m2: "A bill's wording can change between sessions. We matched bills by reading sponsor memos or by matching official titles, and each bill says which.",
+      m3: "An idea can also pass inside a larger bill, a budget or a regulation. If you know of one we missed, please tell us.",
+      m4: "Listing a bill isn't an endorsement. This is an independent, nonpartisan project, not a government service.",
+      m5: "Bill records come from the Center for Philadelphia's Urban Future, which collects them from the General Assembly's website. We added the plain-language descriptions and chose which bills belong together.",
+      dataLink: "Bill data source", csv: "Download the bill histories (CSV)",
+      verifiedLabel: "Data last verified:", footReport: "Report a mistake", footBarrier: "Report an access barrier in this tool", footCode: "Source code",
+      footCount: "Page visits are counted anonymously with GoatCounter. No cookies, and never what you type.",
+      footBy: "Built by Nico Meyering, a Disabled civic technologist in Philadelphia, as a personal project. It doesn't speak for any board or commission he serves on."
+    },
+    es: {
+      docTitle: "Still Waiting: proyectos de ley sobre discapacidad que siguen volviendo en Pensilvania", langBtn: "English", langBtnLang: "en",
+      skip: "Saltar al contenido principal", h1: "El mismo proyecto. Otro número. Seguimos esperando.",
+      lede: "La legislatura de Pensilvania vuelve a empezar cada dos años. Un proyecto de ley que no se aprueba desaparece y hay que presentarlo otra vez. Estas propuestas sobre discapacidad se han presentado en al menos tres períodos.",
+      boardProposals: "propuestas", boardBills: "proyectos desde 2015", boardLaws: "llegaron a ser ley",
+      boardNote: "Elegimos propuestas porque siguen volviendo, así que no son una muestra de todos los proyectos sobre discapacidad.",
+      filterLegend: "Mostrar", fAll: "Todo", fDisability: "Proyectos sobre discapacidad", fVeterans: "Proyectos para veteranos con discapacidad",
+      hDisability: "Proyectos sobre discapacidad", hVeterans: "Proyectos para veteranos con discapacidad",
+      hKey: "Hasta dónde puede llegar un proyecto",
+      s0: "No encontramos", s1: "Enviado a comité", s2: "Aprobado en comité", s3: "Aprobado en una cámara", s4: "Ya es ley",
+      k1: "Todos empiezan aquí. La mayoría también se detiene aquí.", k2: "Un comité votó para que avanzara.", k3: "Lo aprobó la Cámara o el Senado.", k4: "Lo aprobaron ambas cámaras y se convirtió en ley.",
+      stub: "períodos", would: "Qué haría", source: "Memorando de quien lo patrocina", track: "Hasta dónde llegó en cada período",
+      nextNone: "Aún no encontramos memorando", nextYes: "Memorando: {date}",
+      billsN: "Todos los proyectos y pasos ({n})", sponsor: "Patrocinio principal", cos: "copatrocinios", official: "Página oficial de {id} (en inglés)", vote: "Aprobado {v}",
+      matchTitle: "Relacionado por su título oficial, no por un memorando.",
+      ask: "Pregunte a su legislador o legisladora", askHelp: "Este mensaje no toma partido. Cámbielo como quiera. Se queda en su dispositivo.",
+      msg: "Estimado/a senador/a o representante:\n\nVivo en su distrito. Le escribo sobre una propuesta que se ha presentado en {n} períodos legislativos desde 2015 y no ha llegado a ser ley: {title}. El proyecto más reciente fue {id}, en 2025-26.\n\n¿Cree que se presentará otra vez en 2027-28? ¿La apoya? ¿Por qué sí o por qué no? Si llega a un comité en el que usted participa, ¿pedirá una audiencia o un voto?\n\nGracias,\n[Su nombre y dirección]",
+      msgLabel: "Su mensaje", copy: "Copiar mensaje", copied: "Copiado. Péguelo en un correo o formulario.", copyFail: "No se pudo copiar. Seleccione el texto y cópielo.",
+      find: "Encuentre a sus legisladores (en inglés)",
+      hComing: "Lo que viene en 2027-28", comingLede: "Antes de presentar un proyecto, quien legisla envía un memorando para buscar copatrocinio. Estos memorandos son de diciembre de 2026. Todavía no son proyectos de ley, y algunos quizá nunca se presenten.",
+      house: "Cámara", senate: "Senado", former: "fue {id} en el período anterior", opens: "Leer el memorando (en inglés)",
+      hMethod: "Qué saber antes de citar esto",
+      m1: "Los registros empiezan en el período 2015-16. Algunas propuestas pueden ser más antiguas.",
+      m2: "El texto puede cambiar de un período a otro. Relacionamos los proyectos leyendo memorandos o comparando títulos oficiales, y cada proyecto indica cuál.",
+      m3: "Una idea también puede aprobarse dentro de un proyecto más grande, un presupuesto o un reglamento. Si nos faltó alguno, avísenos.",
+      m4: "Incluir un proyecto no significa apoyarlo. Este es un proyecto independiente y no partidista, no un servicio del gobierno.",
+      m5: "Los registros vienen del Center for Philadelphia's Urban Future, que los reúne del sitio de la Asamblea General. Nosotros escribimos las descripciones y elegimos qué proyectos van juntos. Los pasos oficiales aparecen en inglés.",
+      dataLink: "Fuente de los datos (en inglés)", csv: "Descargar los historiales (CSV, en inglés)",
+      verifiedLabel: "Datos verificados por última vez:", footReport: "Informar de un error", footBarrier: "Informar de una barrera de acceso", footCode: "Código fuente",
+      footCount: "Contamos las visitas de forma anónima con GoatCounter. Sin cookies, y nunca lo que usted escribe.",
+      footBy: "Creado por Nico Meyering, tecnólogo cívico con discapacidad en Filadelfia, como proyecto personal. No habla en nombre de ninguna junta o comisión de la que forma parte."
+    }
+  };
+  if (typeof module !== "undefined" && module.exports) module.exports = T;
+  else root.SW_TEXT = T;
+})(this);

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://gc.zgo.at; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://meyeringn.goatcounter.com; connect-src 'self' https://meyeringn.goatcounter.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<title>Still Waiting: Pennsylvania disability bills that keep coming back</title>
+<meta name="description" content="Pennsylvania disability bills that get filed again and again, how far each one got, and what's coming in 2027-28. Free, nonpartisan, in English and Spanish.">
+<meta name="theme-color" content="#14191d">
+<meta property="og:title" content="Still Waiting">
+<meta property="og:description" content="Pennsylvania disability bills that keep coming back, and how far each one got.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://meyeringn.github.io/still-waiting/">
+<meta property="og:image" content="https://meyeringn.github.io/still-waiting/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Share card for Still Waiting: a waiting-room number board reading 10 proposals tracked, 56 bills filed since 2015, 0 became law.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%2314191d'/%3E%3Ctext x='32' y='47' font-family='Arial' font-weight='700' font-size='42' text-anchor='middle' fill='%23ffb454'%3E0%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Big+Shoulders+Display:wght@700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Skip to main content</a>
+<header class="top">
+  <div class="wrap top__in">
+    <a class="brand" href="./">Still Waiting</a>
+    <button type="button" class="lang" id="langBtn" lang="es">Español</button>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+  <section class="hero" aria-labelledby="h1">
+    <div class="wrap hero__in">
+      <div>
+        <h1 id="h1" data-i18n="h1">Same bills. New number. Still waiting.</h1>
+        <p class="lede" data-i18n="lede">Pennsylvania's legislature starts over every two years. A bill that doesn't pass is gone, and its supporters have to file it again. These disability proposals have been filed in at least three sessions.</p>
+      </div>
+      <div class="boardwrap">
+        <ul class="board">
+          <li><strong id="nProposals">10</strong> <span data-i18n="boardProposals">proposals tracked</span></li>
+          <li><strong id="nBills">56</strong> <span data-i18n="boardBills">bills filed since 2015</span></li>
+          <li><strong id="nLaws">0</strong> <span data-i18n="boardLaws">became law</span></li>
+        </ul>
+        <p class="small" data-i18n="boardNote">We chose proposals because they keep coming back, so this isn't a sample of all disability bills.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <noscript><p class="notice">This page needs JavaScript to show the bills. You can <a href="data/bill-histories.csv">download the bill histories (CSV)</a> instead.</p></noscript>
+
+    <section aria-labelledby="hKey"><h2 id="hKey" data-i18n="hKey">How far a bill can get</h2><ol class="key" id="key"></ol></section>
+
+    <fieldset class="filter">
+      <legend data-i18n="filterLegend">Show</legend>
+      <label><input type="radio" name="show" value="all" checked autocomplete="off"> <span data-i18n="fAll">Everything</span></label>
+      <label><input type="radio" name="show" value="disability" autocomplete="off"> <span data-i18n="fDisability">Disability bills</span></label>
+      <label><input type="radio" name="show" value="veterans" autocomplete="off"> <span data-i18n="fVeterans">Disabled veterans' bills</span></label>
+    </fieldset>
+
+    <section data-group="disability" aria-labelledby="hD"><h2 id="hD" data-i18n="hDisability">Disability bills</h2><div id="list-disability"></div></section>
+    <section data-group="veterans" aria-labelledby="hV"><h2 id="hV" data-i18n="hVeterans">Disabled veterans' bills</h2><div id="list-veterans"></div></section>
+
+    <section class="coming" aria-labelledby="hC">
+      <h2 id="hC" data-i18n="hComing">Coming up in 2027-28</h2>
+      <p data-i18n="comingLede">Before filing a bill, a legislator sends colleagues a memo asking for co-sponsors.</p>
+      <div data-group="disability"><h3 data-i18n="hDisability">Disability bills</h3><ul class="memos" id="coming-disability"></ul></div>
+      <div data-group="veterans"><h3 data-i18n="hVeterans">Disabled veterans' bills</h3><ul class="memos" id="coming-veterans"></ul></div>
+    </section>
+
+    <section class="method" aria-labelledby="hM">
+      <h2 id="hM" data-i18n="hMethod">What to know before you quote this</h2>
+      <ul>
+        <li data-i18n="m1"></li><li data-i18n="m2"></li><li data-i18n="m3"></li><li data-i18n="m4"></li><li data-i18n="m5"></li>
+      </ul>
+      <p><a href="data/bill-histories.csv" data-i18n="csv">Download the bill histories (CSV)</a> · <a href="https://github.com/phila-urban-future/pa-legislature" data-i18n="dataLink">Bill data source</a></p>
+    </section>
+  </div>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p><strong data-i18n="verifiedLabel">Data last verified:</strong> <span id="verified">December 26, 2026</span></p>
+    <p data-i18n="footBy">Built by Nico Meyering, a Disabled civic technologist in Philadelphia, as a personal project.</p>
+    <p><a href="https://github.com/meyeringn/still-waiting/issues/new?template=data-error.yml" data-i18n="footReport">Report a mistake</a> · <a href="https://github.com/meyeringn/still-waiting/issues/new?template=access-barrier.yml" data-i18n="footBarrier">Report an access barrier in this tool</a> · <a href="https://github.com/meyeringn/still-waiting" data-i18n="footCode">Source code</a></p>
+    <p data-i18n="footCount">Page visits are counted anonymously with GoatCounter. No cookies, and never what you type.</p>
+  </div>
+</footer>
+<script src="js/bills.js"></script>
+<script src="js/data.js"></script>
+<script src="js/core.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/app.js"></script>
+<script src="js/gc.js"></script>
+<script data-goatcounter="https://meyeringn.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
