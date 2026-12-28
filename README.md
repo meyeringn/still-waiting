@@ -34,7 +34,7 @@ Two bills can share a title and do different things. HB 2337 (2021) has the same
 - Sponsor memos and bill pages: [palegis.us](https://www.palegis.us/)
 - **Data last verified:** December 26, 2026
 
-A weekly check looks for new 2027-28 memos and bills and opens an issue for a person to review. It never changes the site by itself.
+A weekly check looks for new 2027-28 memos and bills that mention disability or share a tracked proposal's subject, and opens an issue for a person to review. It never changes the site by itself.
 
 ## Privacy
 

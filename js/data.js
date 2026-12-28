@@ -51,7 +51,10 @@
         title: { en: "No deceptive questioning of people with intellectual disabilities or autism", es: "Prohibir el engaño al interrogar a personas con discapacidad intelectual o autismo" },
         would: { en: "Bar deceptive police tactics during custodial questioning. A confession obtained that way could not be used in court unless the state proves it was voluntary.",
           es: "Prohibir tácticas engañosas durante interrogatorios bajo custodia. Una confesión obtenida así no podría usarse en la corte, salvo que el estado demuestre que fue voluntaria." },
-        source: memo("house", 45912), next: null },
+        source: memo("house", 45912), next: null,
+        related: { url: memo("house", 50563), date: "2026-12-07", text: {
+          en: "Related, not counted here: a new House memo proposes banning deceptive interrogation of any suspect. It doesn't mention disability.",
+          es: "Relacionado, no se cuenta aquí: un nuevo memorando de la Cámara propone prohibir el engaño al interrogar a cualquier sospechoso. No menciona la discapacidad." } } },
       { id: "vet-pensions", group: "veterans",
         title: { en: "Raise pensions for blind, amputee and paralyzed veterans", es: "Aumentar la pensión de veteranos ciegos, amputados y paralizados" },
         would: { en: "Raise a state pension that pays $150 a month. Sponsors say it hasn't gone up since 1999. The new Senate memo proposes $180, and the new House memo proposes $200.",
