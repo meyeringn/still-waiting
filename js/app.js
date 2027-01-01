@@ -69,6 +69,7 @@
         el("p", {}, [el("strong", { text: t("would") + ": " }), p.would[lang] + " ", el("a", { href: p.source, "aria-describedby": "h-" + p.id, text: t("source") })]),
         el("p", { class: "tracklabel", id: "t-" + p.id, text: t("track") }),
         el("ol", { class: "track", "aria-labelledby": "t-" + p.id + " h-" + p.id }, C.bySession(D.sessions, bills).map(trackCell).concat(nextCell(p))),
+        p.related ? el("p", { class: "small" }, [p.related.text[lang] + " ", el("a", { href: p.related.url, "aria-describedby": "h-" + p.id, text: t("relatedLink", { date: C.formatDate(p.related.date, lang) }) })]) : null,
         el("details", {}, [el("summary", { "aria-describedby": "h-" + p.id, text: t("billsN", { n: bills.length }) }), el("ol", { class: "bills" }, bills.map(billBlock))]),
         el("details", {}, [
           el("summary", { "aria-describedby": "h-" + p.id, text: t("ask") }),

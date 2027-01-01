@@ -14,6 +14,10 @@ test("every proposal has bills in at least three sessions, both languages and an
     assert.ok(["disability", "veterans"].includes(p.group));
     assert.match(p.source, official);
     for (const f of [p.title, p.would]) assert.ok(f.en && f.es, p.id);
+    if (p.related) {
+      assert.match(p.related.url, official); assert.match(p.related.date, /^\d{4}-\d\d-\d\d$/);
+      assert.ok(p.related.text.en && p.related.text.es, p.id);
+    }
     for (const n of p.next || []) { assert.match(n.url, official); assert.match(n.date, /^2026-12-\d\d$/); }
   }
 });
